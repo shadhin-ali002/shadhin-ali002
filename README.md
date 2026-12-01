@@ -16,6 +16,9 @@ extracting and checking genomic DNA from human blood. I'm now bringing more data
 - **[AMR analysis and visualization](https://github.com/shadhin-ali002/amr-analysis-and-visualization)** (Python): a command-line tool for *Neisseria gonorrhoeae* antimicrobial
   resistance. It summarises MIC workbooks (E-strip vs agar-dilution agreement, QC) and detects mutations in
   30 resistance genes from genome assemblies with BLAST+. Results come out as Excel tables and PDF/HTML reports.
+- **[E-strip plate analysis](https://github.com/shadhin-ali002/e-strip-plate-analysis)** (Python): a command-line tool for E-strip plate photos of *Neisseria gonorrhoeae*.
+  It matches photos to isolates, aligns and crops the plates, labels them with the MIC from the workbook, and
+  builds PowerPoint, Word and PDF galleries.
 
 ## Lab skills
 
