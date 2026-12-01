@@ -19,6 +19,8 @@ extracting and checking genomic DNA from human blood. I'm now bringing more data
 - **[E-strip plate analysis](https://github.com/shadhin-ali002/e-strip-plate-analysis)** (Python): a command-line tool for E-strip plate photos of *Neisseria gonorrhoeae*.
   It matches photos to isolates, aligns and crops the plates, labels them with the MIC from the workbook, and
   builds PowerPoint, Word and PDF galleries.
+- **Agar-dilution plate analysis** (Python, private for now): a command-line tool for agar-dilution plate photos of *Neisseria gonorrhoeae*.
+  It scores growth at 26 spots per plate, checks replicates and layouts, and writes review tables and a PowerPoint deck.
 
 ## Lab skills
 
